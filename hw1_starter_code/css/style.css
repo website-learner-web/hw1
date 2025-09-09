@@ -1,0 +1,32 @@
+ body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+ }
+ header{
+    background-color: skyblue;
+ }
+ nav{
+    background-color: cornflowerblue;
+ }
+ main{
+    background-color: gray;
+    font-size: large;
+ }
+ footer{
+    background-color: salmon;
+    color: white;
+    text-align: center;
+ }
+ li{
+    display: inline-block;
+    width: 120px;
+    text-align: center;
+ }
+ h1{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: skyblue;
+ }
+ p{
+    line-height: 1.6;
+ }
